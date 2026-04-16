@@ -95,6 +95,12 @@ This project is uploaded and hosted on Hugging Face Spaces using Gradio. Users c
 
 https://huggingface.co/spaces/AkramLodi/Handwritten_Digit_Recognition_using_CNN
 
+### Example Interface
+
+![Sample Interface - Digit 6 Prediction](sample_interface_higgingface_spaces.png)
+
+The image above shows an example where a user uploaded a digit 6, and the model correctly predicted it as 6.
+
 ## Author
 
 Mohammed Akram
